@@ -1,0 +1,85 @@
+domain,evalset,model,experiment,variant,note,seeds,stratum,n_docs,share_docs,error,lo,hi
+yelp,test,MiniLM-LR,curve,none,"256orig, five training samples",5,up to 126,5092,0.5092,0.09567949175834656,0.0881514847278595,0.10315597057342529
+yelp,test,MiniLM-LR,curve,none,"256orig, five training samples",5,127 to 254,2916,0.2916,0.11207132786512375,0.10185433179140091,0.12305569648742676
+yelp,test,MiniLM-LR,curve,none,"256orig, five training samples",5,over 254,1992,0.1992,0.14989958703517914,0.13541321456432343,0.16422860324382782
+yelp,test,LR,curve,none,five training samples,5,up to 126,5092,0.5092,0.07608012855052948,0.06984970718622208,0.08282903581857681
+yelp,test,LR,curve,none,five training samples,5,127 to 254,2916,0.2916,0.07846365123987198,0.0698055848479271,0.08751286566257477
+yelp,test,LR,curve,none,five training samples,5,over 254,1992,0.1992,0.07499999552965164,0.0645289346575737,0.08522235602140427
+yelp,test,NB,curve,none,five training samples,5,up to 126,5092,0.5092,0.12863315641880035,0.11966443061828613,0.13744281232357025
+yelp,test,NB,curve,none,five training samples,5,127 to 254,2916,0.2916,0.14513030648231506,0.1328682005405426,0.1562288999557495
+yelp,test,NB,curve,none,five training samples,5,over 254,1992,0.1992,0.12881526350975037,0.11561338603496552,0.14248444139957428
+yelp,test,MLP,curve,none,five training samples,5,up to 126,5092,0.5092,0.08334643393754959,0.07722974568605423,0.08961209654808044
+yelp,test,MLP,curve,none,five training samples,5,127 to 254,2916,0.2916,0.08539094775915146,0.07742152363061905,0.09353889524936676
+yelp,test,MLP,curve,none,five training samples,5,over 254,1992,0.1992,0.081827312707901,0.07212438434362411,0.09145244210958481
+yelp,test,MiniLM-LR,enc_ablation,256orig,"256orig, fixed training set",1,up to 126,5092,0.5092,0.09505105763673782,0.08710013329982758,0.1031084805727005
+yelp,test,MiniLM-LR,enc_ablation,256orig,"256orig, fixed training set",1,127 to 254,2916,0.2916,0.10973937064409256,0.09861969947814941,0.12091328203678131
+yelp,test,MiniLM-LR,enc_ablation,256orig,"256orig, fixed training set",1,over 254,1992,0.1992,0.1495983898639679,0.13424783945083618,0.16456490755081177
+yelp,test,MiniLM-LR,enc_ablation,256joined,"256joined, fixed training set",1,up to 126,5092,0.5092,0.10369206964969635,0.09538031369447708,0.1119033694267273
+yelp,test,MiniLM-LR,enc_ablation,256joined,"256joined, fixed training set",1,127 to 254,2916,0.2916,0.1213991791009903,0.10934797674417496,0.1332646757364273
+yelp,test,MiniLM-LR,enc_ablation,256joined,"256joined, fixed training set",1,over 254,1992,0.1992,0.13604417443275452,0.12150872498750687,0.15160538256168365
+yelp,test,MiniLM-LR,enc_ablation,128joined,"128joined, fixed training set",1,up to 126,5092,0.5092,0.10172820091247559,0.09355896711349487,0.10994507372379303
+yelp,test,MiniLM-LR,enc_ablation,128joined,"128joined, fixed training set",1,127 to 254,2916,0.2916,0.14471879601478577,0.1315525770187378,0.15854224562644958
+yelp,test,MiniLM-LR,enc_ablation,128joined,"128joined, fixed training set",1,over 254,1992,0.1992,0.20281124114990234,0.18551234900951385,0.2200939953327179
+amazon,test,MiniLM-LR,curve,none,"256orig, five training samples",5,up to 126,6962,0.6962,0.12826773524284363,0.12114275246858597,0.13536174595355988
+amazon,test,MiniLM-LR,curve,none,"256orig, five training samples",5,127 to 254,3021,0.3021,0.16683217883110046,0.15507745742797852,0.17925305664539337
+amazon,test,MiniLM-LR,curve,none,"256orig, five training samples",5,over 254,17,0.0017,0.05882352963089943,0.0,0.14738792181015015
+amazon,test,LR,curve,none,five training samples,5,up to 126,6962,0.6962,0.11206550151109695,0.1055016741156578,0.11850288510322571
+amazon,test,LR,curve,none,five training samples,5,127 to 254,3021,0.3021,0.12903012335300446,0.11836668103933334,0.1391577422618866
+amazon,test,LR,curve,none,five training samples,5,over 254,17,0.0017,0.1411764770746231,0.009512986987829208,0.3142857253551483
+amazon,test,NB,curve,none,five training samples,5,up to 126,6962,0.6962,0.16176384687423706,0.1536587029695511,0.16934847831726074
+amazon,test,NB,curve,none,five training samples,5,127 to 254,3021,0.3021,0.19013571739196777,0.17676611244678497,0.20309937000274658
+amazon,test,NB,curve,none,five training samples,5,over 254,17,0.0017,0.23529411852359772,0.043391305953264236,0.4615384638309479
+amazon,test,MLP,curve,none,five training samples,5,up to 126,6962,0.6962,0.111663319170475,0.10526907444000244,0.11807273328304291
+amazon,test,MLP,curve,none,five training samples,5,127 to 254,3021,0.3021,0.12843430042266846,0.1178540587425232,0.13862212002277374
+amazon,test,MLP,curve,none,five training samples,5,over 254,17,0.0017,0.16470587253570557,0.012500000186264515,0.34285712242126465
+amazon,test,MiniLM-LR,enc_ablation,256orig,"256orig, fixed training set",1,up to 126,6962,0.6962,0.12984775006771088,0.12215021252632141,0.13781298696994781
+amazon,test,MiniLM-LR,enc_ablation,256orig,"256orig, fixed training set",1,127 to 254,3021,0.3021,0.17014233767986298,0.15727145969867706,0.18395811319351196
+amazon,test,MiniLM-LR,enc_ablation,256orig,"256orig, fixed training set",1,over 254,17,0.0017,0.05882352963089943,0.0,0.20000000298023224
+amazon,test,MiniLM-LR,enc_ablation,256joined,"256joined, fixed training set",1,up to 126,6962,0.6962,0.13013501465320587,0.12224768102169037,0.13810689747333527
+amazon,test,MiniLM-LR,enc_ablation,256joined,"256joined, fixed training set",1,127 to 254,3021,0.3021,0.16749420762062073,0.15410472452640533,0.18092136085033417
+amazon,test,MiniLM-LR,enc_ablation,256joined,"256joined, fixed training set",1,over 254,17,0.0017,0.05882352963089943,0.0,0.20000000298023224
+amazon,test,MiniLM-LR,enc_ablation,128joined,"128joined, fixed training set",1,up to 126,6962,0.6962,0.129129558801651,0.12094636261463165,0.13700608909130096
+amazon,test,MiniLM-LR,enc_ablation,128joined,"128joined, fixed training set",1,127 to 254,3021,0.3021,0.1777557134628296,0.16434180736541748,0.19166798889636993
+amazon,test,MiniLM-LR,enc_ablation,128joined,"128joined, fixed training set",1,over 254,17,0.0017,0.11764705926179886,0.0,0.2917279303073883
+tweets,test,MiniLM-LR,curve,none,"256orig, five training samples",5,up to 126,6347,1.0,0.10827161371707916,0.10064597427845001,0.11577201634645462
+tweets,test,MiniLM-LR,curve,none,"256orig, five training samples",5,127 to 254,0,0.0,,,
+tweets,test,MiniLM-LR,curve,none,"256orig, five training samples",5,over 254,0,0.0,,,
+tweets,test,LR,curve,none,five training samples,5,up to 126,6347,1.0,0.21868599951267242,0.20863240957260132,0.2291492074728012
+tweets,test,LR,curve,none,five training samples,5,127 to 254,0,0.0,,,
+tweets,test,LR,curve,none,five training samples,5,over 254,0,0.0,,,
+tweets,test,NB,curve,none,five training samples,5,up to 126,6347,1.0,0.16637781262397766,0.1569245308637619,0.17567354440689087
+tweets,test,NB,curve,none,five training samples,5,127 to 254,0,0.0,,,
+tweets,test,NB,curve,none,five training samples,5,over 254,0,0.0,,,
+tweets,test,MLP,curve,none,five training samples,5,up to 126,6347,1.0,0.18786828219890594,0.17904363572597504,0.19713564217090607
+tweets,test,MLP,curve,none,five training samples,5,127 to 254,0,0.0,,,
+tweets,test,MLP,curve,none,five training samples,5,over 254,0,0.0,,,
+tweets,test,MiniLM-LR,enc_ablation,256orig,"256orig, fixed training set",1,up to 126,6347,1.0,0.10824011266231537,0.1006774827837944,0.11564912647008896
+tweets,test,MiniLM-LR,enc_ablation,256orig,"256orig, fixed training set",1,127 to 254,0,0.0,,,
+tweets,test,MiniLM-LR,enc_ablation,256orig,"256orig, fixed training set",1,over 254,0,0.0,,,
+tweets,test,MiniLM-LR,enc_ablation,256joined,"256joined, fixed training set",1,up to 126,6347,1.0,0.10808255523443222,0.1006774827837944,0.11564518511295319
+tweets,test,MiniLM-LR,enc_ablation,256joined,"256joined, fixed training set",1,127 to 254,0,0.0,,,
+tweets,test,MiniLM-LR,enc_ablation,256joined,"256joined, fixed training set",1,over 254,0,0.0,,,
+tweets,test,MiniLM-LR,enc_ablation,128joined,"128joined, fixed training set",1,up to 126,6347,1.0,0.10808255523443222,0.1006774827837944,0.11564518511295319
+tweets,test,MiniLM-LR,enc_ablation,128joined,"128joined, fixed training set",1,127 to 254,0,0.0,,,
+tweets,test,MiniLM-LR,enc_ablation,128joined,"128joined, fixed training set",1,over 254,0,0.0,,,
+tweets,idtest,MiniLM-LR,curve,none,"256orig, five training samples",5,up to 126,4932,1.0,0.12433090060949326,0.1149979755282402,0.13365775346755981
+tweets,idtest,MiniLM-LR,curve,none,"256orig, five training samples",5,127 to 254,0,0.0,,,
+tweets,idtest,MiniLM-LR,curve,none,"256orig, five training samples",5,over 254,0,0.0,,,
+tweets,idtest,LR,curve,none,five training samples,5,up to 126,4932,1.0,0.15912409126758575,0.14947283267974854,0.1693035215139389
+tweets,idtest,LR,curve,none,five training samples,5,127 to 254,0,0.0,,,
+tweets,idtest,LR,curve,none,five training samples,5,over 254,0,0.0,,,
+tweets,idtest,NB,curve,none,five training samples,5,up to 126,4932,1.0,0.16443634033203125,0.15470397472381592,0.17457421123981476
+tweets,idtest,NB,curve,none,five training samples,5,127 to 254,0,0.0,,,
+tweets,idtest,NB,curve,none,five training samples,5,over 254,0,0.0,,,
+tweets,idtest,MLP,curve,none,five training samples,5,up to 126,4932,1.0,0.15060827136039734,0.1415642946958542,0.1598540097475052
+tweets,idtest,MLP,curve,none,five training samples,5,127 to 254,0,0.0,,,
+tweets,idtest,MLP,curve,none,five training samples,5,over 254,0,0.0,,,
+tweets,idtest,MiniLM-LR,enc_ablation,256orig,"256orig, fixed training set",1,up to 126,4932,1.0,0.1242903470993042,0.11495843529701233,0.13361719250679016
+tweets,idtest,MiniLM-LR,enc_ablation,256orig,"256orig, fixed training set",1,127 to 254,0,0.0,,,
+tweets,idtest,MiniLM-LR,enc_ablation,256orig,"256orig, fixed training set",1,over 254,0,0.0,,,
+tweets,idtest,MiniLM-LR,enc_ablation,256joined,"256joined, fixed training set",1,up to 126,4932,1.0,0.12631791830062866,0.11719383299350739,0.13565489649772644
+tweets,idtest,MiniLM-LR,enc_ablation,256joined,"256joined, fixed training set",1,127 to 254,0,0.0,,,
+tweets,idtest,MiniLM-LR,enc_ablation,256joined,"256joined, fixed training set",1,over 254,0,0.0,,,
+tweets,idtest,MiniLM-LR,enc_ablation,128joined,"128joined, fixed training set",1,up to 126,4932,1.0,0.12631791830062866,0.11719383299350739,0.13565489649772644
+tweets,idtest,MiniLM-LR,enc_ablation,128joined,"128joined, fixed training set",1,127 to 254,0,0.0,,,
+tweets,idtest,MiniLM-LR,enc_ablation,128joined,"128joined, fixed training set",1,over 254,0,0.0,,,

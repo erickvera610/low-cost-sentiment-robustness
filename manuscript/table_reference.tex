@@ -1,0 +1,22 @@
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Yelp} & \multicolumn{2}{c}{Amazon} & \multicolumn{2}{c}{Tweets-ID} & \multicolumn{2}{c}{Tweets-official} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(l){8-9}
+Model & macro-F1 & AUC & macro-F1 & AUC & macro-F1 & AUC & macro-F1 & AUC \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{20{,}000 training documents}} \\
+Majority & 33.3 $\pm$ 0.0 & 50.0 & 33.3 $\pm$ 0.0 & 50.0 & 41.6 $\pm$ 0.0 & 50.0 & 27.2 $\pm$ 0.0 & 50.0 \\
+NB & 86.6 $\pm$ 0.2 & 92.7 & 82.9 $\pm$ 0.1 & 90.6 & 79.3 $\pm$ 0.0 & 88.5 & 82.4 $\pm$ 0.0 & 90.4 \\
+LR & 92.3 $\pm$ 0.1 & 97.8 & 88.3 $\pm$ 0.1 & 95.2 & 79.7 $\pm$ 0.0 & 89.9 & 77.7 $\pm$ 0.0 & 88.6 \\
+LR-count & 91.4 $\pm$ 0.1 & 96.8 & 87.7 $\pm$ 0.1 & 94.3 & 80.6 $\pm$ 0.0 & 90.2 & 77.3 $\pm$ 0.0 & 89.2 \\
+MLP & 91.6 $\pm$ 0.4 & 97.5 & 88.3 $\pm$ 0.1 & 95.3 & 81.0 $\pm$ 0.2 & 90.5 & 80.5 $\pm$ 0.1 & 89.9 \\
+MiniLM-LR & 88.9 $\pm$ 0.1 & 95.7 & 86.0 $\pm$ 0.1 & 93.4 & 84.4 $\pm$ 0.0 & 93.8 & 88.6 $\pm$ 0.0 & 95.7 \\
+\addlinespace
+\multicolumn{9}{@{}l}{\emph{Whole training pool (50{,}000 documents)}} \\
+NB & 86.7 $\pm$ 0.0 & 92.8 & 83.9 $\pm$ 0.0 & 91.0 & -- & -- & -- & -- \\
+LR & 93.0 $\pm$ 0.0 & 98.1 & 89.4 $\pm$ 0.0 & 95.9 & -- & -- & -- & -- \\
+LR-count & 92.4 $\pm$ 0.0 & 97.4 & 88.8 $\pm$ 0.0 & 95.1 & -- & -- & -- & -- \\
+MLP & 92.4 $\pm$ 0.2 & 97.9 & 89.3 $\pm$ 0.1 & 95.9 & -- & -- & -- & -- \\
+MiniLM-LR & 89.3 $\pm$ 0.0 & 95.8 & 86.3 $\pm$ 0.0 & 93.6 & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}

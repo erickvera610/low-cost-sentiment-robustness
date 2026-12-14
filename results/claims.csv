@@ -1,0 +1,96 @@
+ok,claim
+True,5.1 NB is behind LR on both review domains at the reference setting
+True,5.1 LR-count lies between NB and LR on the reviews
+True,5.1 most of the NB-LR distance on yelp is between NB and LR-count
+True,5.1 NB is last and behind LR on yelp with the whole pool
+True,5.1 most of the NB-LR distance on amazon is between NB and LR-count
+True,5.1 NB is last and behind LR on amazon with the whole pool
+True,5.1 the MLP is ahead of LR on Tweets-ID
+True,5.1 NB and LR do not differ on Tweets-ID at the reference setting
+True,5.1 NB is first on the official tweet split and ahead of LR
+True,5.2 NB minus LR excludes zero (negative) at every size on both review domains
+True,5.2 the NB-LR distance on yelp is largest below 500 documents
+True,5.2 the NB-LR distance on amazon is largest below 500 documents
+True,5.2 even the best alpha in hindsight leaves NB below the selected LR on whole reviews (50 to 200 documents)
+True,5.2 NB varies strongly between samples of 50 Yelp reviews
+True,"5.2 the largest gain of NB from re-tuning is on Yelp with 1,000 documents"
+True,"5.2 with both models re-tuned, NB minus LR excludes zero at every size on the reviews"
+True,5.2 with validation thresholds NB stays behind LR on the reviews
+True,5.2 the AUC of NB is below that of LR at every size on the reviews
+True,5.2 LR-count is ahead of NB on Yelp at every size
+True,5.2 on Amazon NB is level with or ahead of LR-count at 100 and 200 documents and behind from 500 on
+True,5.2 cutting the reviews costs LR more than NB
+True,5.2 the NB-LR gap changes in favour of NB on the cut reviews at every size
+True,5.2 gap changes on Yelp exist
+True,5.2 LR ahead on Yelp-20 with 50 and 100 documents
+True,"5.2 NB ahead on Yelp-20 with 500 to 10,000 documents (found: ['500', '1000', '2000', '5000', '10000'])"
+True,"5.2 no difference on Yelp-20 with 20,000 and 50,000 documents"
+True,"5.2 LR ahead on Amazon-20 from 1,000 documents on"
+True,5.2 on counts NB is ahead on the short texts at small sizes and behind with the largest training sets
+True,"5.2 NB ahead on Tweets-ID up to 5,000 tweets, no difference with 10,000 and 20,000"
+True,5.2 the AUC of NB and LR does not differ with fewer than 200 tweets
+True,"5.2 with validation thresholds NB is ahead with 500 and 1,000 tweets and not from 2,000 on"
+True,5.2 class weights reduce the lead of NB with 500 tweets
+True,5.2 LR predicts positive for almost every tweet with 50 tweets
+True,5.3 the MLP is ahead of LR on Tweets-ID at every size
+True,"5.3 with the epoch budget and early stopping the MLP stays near the majority baseline on tweets (500 to 2,000)"
+True,"5.3 without early stopping the MLP recovers with 1,000 and 2,000 tweets but not with 500"
+True,5.3 the largest cost of the epoch budget on reviews is on Amazon with 500 documents
+True,5.5 every model loses under the pure label shift
+True,5.5 among the bag-of-words models only the MLP changes distinguishably under the document shift at pool proportions
+True,5.5 the encoder gains under the document shift at pool proportions
+True,5.5 NB gains and LR and LR-count lose from Tweets-ID to the official split
+True,5.5 the label shift hardly changes the NB-LR difference
+True,5.5 the predicted positive share of NB falls most and is closest to the true share on the official split
+True,5.5 the AUC of NB rises and that of LR falls on the official split
+True,5.5 LR stays below NB on the official split over its whole regularisation path
+True,5.5 the EM correction raises macro-F1 for every model under the pure label shift
+True,5.5 the EM correction lowers macro-F1 for every model on the official split
+True,5.5 EM underestimates the positive share on the official split for every model
+True,5.5 the correction with the true proportion does not help LR and hurts NB on the official split
+True,"5.5 tomorrow, may and trump are among the 14 tokens of the table"
+True,5.5 the pool is separable from the official split and not from Tweets-ID or the validation split
+True,"5.6 bigrams help every model on whole reviews with 20,000 documents"
+True,"5.6 bigrams help NB most at 20,000"
+True,5.6 after re-tuning bigrams help NB and LR on reviews at both sizes
+True,"5.6 NB on Yelp with 2,000 documents: loss with the selected alpha, gain after re-tuning"
+True,"5.6 bigrams hurt on Tweets-ID with 2,000 tweets even after re-tuning"
+True,"5.6 no change on Tweets-ID with 20,000 tweets excludes zero"
+True,5.7 retraining with word dropout never helps on the tweets
+True,5.7 NB on Amazon gains from retraining without rare words (k = 50)
+True,5.7 retraining helps all three models under rare-word removal (k = 50) on Tweets-ID
+True,5.7 NB loses least under word dropout and most under rare-word removal at test time
+True,5.8 NB and LR lose in both directions between the review domains
+True,5.8 the EM correction collapses for NB from Yelp to tweets
+True,5.9 Platt scaling raises the positive-class error of every model on the official split
+True,5.9 NB has the largest positive-class calibration error among the bag-of-words models on yelp/test
+True,5.9 Platt scaling does not raise the error in distribution on yelp/test
+True,"5.9 Platt scaling costs LR, LR-count and the MLP less than one point of macro-F1 on yelp/test"
+True,5.9 NB has the largest positive-class calibration error among the bag-of-words models on amazon/test
+True,5.9 Platt scaling does not raise the error in distribution on amazon/test
+True,"5.9 Platt scaling costs LR, LR-count and the MLP less than one point of macro-F1 on amazon/test"
+True,5.9 NB has the largest positive-class calibration error among the bag-of-words models on tweets/idtest
+True,5.9 Platt scaling does not raise the error in distribution on tweets/idtest
+True,"5.9 Platt scaling costs LR, LR-count and the MLP less than one point of macro-F1 on tweets/idtest"
+True,5.10 only NB on Amazon keeps a negation effect after adjustment for length and class (found ['err@amazon@test@neg@NB@adj2'])
+True,5.10 the negation effect on Tweets-ID survives the adjustment for all three models
+True,5.10 contrast cues go with more errors in the reviews for every model after adjustment
+True,5.4 the encoder leads LR on both review domains with 50 and 500 documents
+True,"5.4 the encoder is behind LR on both review domains from 2,000 documents on"
+True,"5.4 on the reviews cut to 20 tokens the encoder leads with 1,000 documents and is level with 20,000"
+True,5.4 the encoder leads LR on Tweets-ID at every size
+True,5.4 the encoder is the best model on the official tweet split
+True,5.7 with half of the tokens deleted the encoder loses at least as much as LR
+True,"5.7 rare-word removal: nothing on Yelp, more than every bag-of-words model on the tweets, below LR on the official split"
+True,"5.7 the rare words seen in training, not the unseen words, carry the loss of the encoder on the official split"
+True,5.10 the negation effect on Tweets-ID holds for the encoder and does not differ distinguishably from that of LR
+True,5.10 the error rate of the encoder grows with the length of Yelp reviews and that of LR does not
+True,A the input of the encoder matters on Yelp only
+True,5.9 the encoder has the lowest positive-class calibration error on all three in-distribution sets
+True,"5.9 best calibrated bag-of-words model: the MLP on Yelp, LR-count on Amazon and Tweets-ID"
+True,5.10 the adjusted negation effect of the encoder remains on Yelp but not on Amazon
+True,"6 on reviews cut to 20 tokens the encoder leads up to 10,000 documents and is behind with the whole pool"
+True,6 under rare-word removal on the reviews the encoder loses no more than the bag-of-words models
+True,5.5 the encoder is first on both tweet test sets
+True,5.2 on Amazon-20 LR is slightly ahead with 50 documents and not distinguishably different with 100 to 500
+True,5.7 of the 48 word-dropout retraining contrasts only the MLP on Yelp with p = 0.5 lies above zero

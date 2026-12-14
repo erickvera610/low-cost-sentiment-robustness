@@ -1,0 +1,8 @@
+{
+ "hyperparameter search (s)": 871.9244015216826,
+ "bag-of-words fits (CPU s)": 2243.0083366699987,
+ "bag-of-words features (CPU s)": 237.82375654299932,
+ "encoder heads (CPU s)": 27.576739871999955,
+ "encoding (CPU s)": 11694.801281257,
+ "documents encoded": 721230
+}

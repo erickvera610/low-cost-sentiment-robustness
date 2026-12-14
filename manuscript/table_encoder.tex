@@ -1,0 +1,18 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Quantity & Yelp & Amazon & Tweets-ID & Tweets-official \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Macro-F1 (\%), head trained on the first 20{,}000 documents of the pool}} \\
+\quad original text, 256 word pieces & 89.0 & 85.8 & 84.4 & 88.6 \\
+\quad joined tokens, 256 word pieces & 88.5 & 85.9 & 84.1 & 88.6 \\
+\quad joined tokens, 128 word pieces & 86.6 & 85.6 & 84.1 & 88.6 \\
+\addlinespace
+\multicolumn{5}{@{}l}{\emph{Test documents, original text}} \\
+\quad word pieces per document, mean & 169.6 & 100.8 & 28.0 & 24.2 \\
+\quad word pieces per document, median & 124 & 90 & 28 & 25 \\
+\quad documents cut at 256 word pieces (\%) & 19.9 & 0.2 & 0.0 & 0.0 \\
+\quad word pieces cut at 256 (\%) & 19.0 & 0.0 & 0.0 & 0.0 \\
+\quad documents cut at 128 word pieces (\%) & 49.1 & 30.4 & 0.0 & 0.0 \\
+\quad word pieces cut at 128 (\%) & 43.4 & 13.7 & 0.0 & 0.0 \\
+\bottomrule
+\end{tabular}

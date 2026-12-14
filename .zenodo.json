@@ -1,0 +1,30 @@
+{
+ "title": "How reliable are low-cost sentiment classifiers under label scarcity and distribution shift? Code and results",
+ "upload_type": "software",
+ "description": "Code, per-run scores, result files and figures of a controlled study of naive Bayes, logistic regression, a multilayer perceptron and a frozen sentence encoder for sentiment classification under label scarcity and distribution shift (Yelp, Amazon, TweetEval).",
+ "creators": [
+  {
+   "name": "Vera Mercado, Erik Jose",
+   "affiliation": "Luddy School of Informatics, Computing, and Engineering, Indiana University Indianapolis",
+   "orcid": "0000-0002-7725-3546"
+  },
+  {
+   "name": "Vera, Johann",
+   "affiliation": "Witchger School of Engineering, Marian University",
+   "orcid": "0000-0001-9594-5960"
+  }
+ ],
+ "keywords": [
+  "sentiment analysis",
+  "label scarcity",
+  "distribution shift",
+  "calibration",
+  "naive Bayes",
+  "logistic regression",
+  "sentence embeddings"
+ ],
+ "license": "mit",
+ "access_right": "open",
+ "notes": "Code under the MIT licence; results and scores under CC-BY-4.0.",
+ "version": "1.0.0"
+}

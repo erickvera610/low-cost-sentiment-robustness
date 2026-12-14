@@ -1,0 +1,54 @@
+{
+ "yelp": {
+  "256orig": {
+   "C": 3.0
+  },
+  "fixed_256orig": {
+   "C": 100.0
+  },
+  "fixed_256joined": {
+   "C": 3.0
+  },
+  "fixed_128joined": {
+   "C": 3.0
+  }
+ },
+ "amazon": {
+  "256orig": {
+   "C": 30.0
+  },
+  "fixed_256orig": {
+   "C": 1.0
+  },
+  "fixed_256joined": {
+   "C": 30.0
+  },
+  "fixed_128joined": {
+   "C": 30.0
+  }
+ },
+ "tweets": {
+  "256orig": {
+   "C": 30.0
+  },
+  "fixed_256orig": {
+   "C": 30.0
+  },
+  "fixed_256joined": {
+   "C": 30.0
+  },
+  "fixed_128joined": {
+   "C": 30.0
+  }
+ },
+ "yelp20": {
+  "256orig": {
+   "C": 1.0
+  }
+ },
+ "amazon20": {
+  "256orig": {
+   "C": 1.0
+  }
+ }
+}

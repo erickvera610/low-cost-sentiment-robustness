@@ -1,0 +1,37 @@
+{
+ "fancyzhx/yelp_polarity/plain_text/train-00000-of-00001.parquet": {
+  "sha256": "87bbf1eee0dc21f1a2790f31d8e9fecb66d09b5ea54e8f246779597170c7c89b",
+  "bytes": 256101803,
+  "revision": "bbf1c97a1f0cf005e5aded43839fd814654a1557"
+ },
+ "fancyzhx/yelp_polarity/plain_text/test-00000-of-00001.parquet": {
+  "sha256": "43f89639c05b9a91634c8c972979e074942f59df15f6369ccb81a7f402af1a25",
+  "bytes": 17701458,
+  "revision": "bbf1c97a1f0cf005e5aded43839fd814654a1557"
+ },
+ "fancyzhx/amazon_polarity/amazon_polarity/train-00000-of-00004.parquet": {
+  "sha256": "57c367f8c74210dde3742b17d103af33820df3af39d029f2a5051a6f87810661",
+  "bytes": 259761770,
+  "revision": "9d9c45c18f8c3cf1b23a3c27917b60cbf28f3289"
+ },
+ "fancyzhx/amazon_polarity/amazon_polarity/test-00000-of-00001.parquet": {
+  "sha256": "65613cc6ec1ab30e19c4dcb8d8fa5612159d77bfa493704b4a9a9c167424992e",
+  "bytes": 117422360,
+  "revision": "9d9c45c18f8c3cf1b23a3c27917b60cbf28f3289"
+ },
+ "cardiffnlp/tweet_eval/sentiment/train-00000-of-00001.parquet": {
+  "sha256": "884ed7990ba4058aa78372f5f9590db308c393820545d9c4f2363f5a2ea12fbf",
+  "bytes": 3781982,
+  "revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be"
+ },
+ "cardiffnlp/tweet_eval/sentiment/validation-00000-of-00001.parquet": {
+  "sha256": "ba8e7513047d4991bcdcc0a22aaa70777e47b609f1b739da5117baf7893f3e56",
+  "bytes": 167140,
+  "revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be"
+ },
+ "cardiffnlp/tweet_eval/sentiment/test-00000-of-00001.parquet": {
+  "sha256": "f73aea52d43879223019e733b944780f7e9203ee32459ea006f554011379fcdf",
+  "bytes": 900553,
+  "revision": "b3a375baf0f409c77e6bc7aa35102b7b3534f8be"
+ }
+}
