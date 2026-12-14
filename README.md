@@ -1,5 +1,7 @@
 # Low-cost sentiment classifiers under label scarcity and distribution shift: code and results
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25169761.svg)](https://doi.org/10.5281/zenodo.25169761)
+
 Code, per-run scores, result files, tables and figures for the article "How reliable are low-cost sentiment
 classifiers under label scarcity and distribution shift? A controlled study on reviews and tweets" by Erik Jose
 Vera Mercado and Johann Vera. The article is under peer review; its text is not part of this release.
@@ -121,3 +123,23 @@ generator seed 20261212.
 
 Code: MIT (`LICENSE`). Result files and scores: CC BY 4.0. The datasets and the encoder keep their own licences and are
 not redistributed.
+
+## How to cite
+
+Please cite the version archived on Zenodo:
+
+> Vera Mercado, E. J., & Vera, J. (2026). *How reliable are low-cost sentiment classifiers under label scarcity and distribution shift? Code and results* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25169761
+
+```bibtex
+@software{vera_mercado_2026_25169761,
+  author    = {Vera Mercado, Erik Jose and Vera, Johann},
+  title     = {{How reliable are low-cost sentiment classifiers under label scarcity and distribution shift? Code and results}},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0.0},
+  doi       = {10.5281/zenodo.25169761},
+  url       = {https://doi.org/10.5281/zenodo.25169761}
+}
+```
+
+The DOI [10.5281/zenodo.25169760](https://doi.org/10.5281/zenodo.25169760) refers to all versions and always resolves to the latest one. `CITATION.cff` holds the same information for the "Cite this repository" button of GitHub.

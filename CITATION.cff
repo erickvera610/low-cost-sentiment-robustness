@@ -14,3 +14,8 @@ license: MIT
 version: "1.0.0"
 date-released: "2026-12-13"
 repository-code: "https://github.com/erickvera610/low-cost-sentiment-robustness"
+doi: "10.5281/zenodo.25169761"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25169760"
+    description: "All versions on Zenodo; resolves to the latest version"
